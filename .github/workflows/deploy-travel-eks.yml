@@ -124,8 +124,8 @@ jobs:
 
       - name: Wait for rollout
         run: |
-          kubectl rollout status deployment/travel-agent-api -n "${NAMESPACE}" --timeout=300s
-          kubectl rollout status deployment/travel-agent-ui -n "${NAMESPACE}" --timeout=300s
+          kubectl rollout status deployment/travel-agent-api -n "${NAMESPACE}" --timeout=500s
+          kubectl rollout status deployment/travel-agent-ui -n "${NAMESPACE}" --timeout=500s
 
       - name: Show deployment summary
         if: always()
